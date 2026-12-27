@@ -15,8 +15,8 @@
       "enabled": true,
       "min_app_version": 1,
       "tray_icon_url": "https://raw.githubusercontent.com/JSOrganizations/MuktoStickerPack/main/packs/mukto_desi_cha_text/tray.webp",
-      "download_url": "https://github.com/JSOrganizations/MuktoStickerPack/releases/download/mukto_desi_cha_text-v1.0.0/mukto_desi_cha_text.muktosticker",
-      "sha256": "48e4e36f1a49c17156a9eb117efc4ebede62a1bc7b9c8551b8d14878f0f9c6c0"
+      "download_url": "https://github.com/JSOrganizations/MuktoStickerPack/releases/download/packs/mukto_desi_cha_text_v1.0.0.muktosticker",
+      "sha256": "ae5572927d665214416700e6b8c59585086bb2fa5e2224a03a2c1bc16f6d4368"
     },
     {
       "id": "mukto_pookie",
@@ -32,8 +32,8 @@
       "enabled": true,
       "min_app_version": 1,
       "tray_icon_url": "https://raw.githubusercontent.com/JSOrganizations/MuktoStickerPack/main/packs/mukto_pookie/tray.webp",
-      "download_url": "https://github.com/JSOrganizations/MuktoStickerPack/releases/download/mukto_pookie-v1.0.0/mukto_pookie.muktosticker",
-      "sha256": "698a442450c0a702d6a6603b7b40d00a461376b77aa193a68f3048a38b0331c0"
+      "download_url": "https://github.com/JSOrganizations/MuktoStickerPack/releases/download/packs/mukto_pookie_v1.0.0.muktosticker",
+      "sha256": "929c77c0535732d2920906d44b834cda2cf2f436fd2653421531d3ea33b73a88"
     }
   ]
 }
