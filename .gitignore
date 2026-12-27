@@ -1,0 +1,19 @@
+# Local build tooling, sealing binaries, raw sources, and release packages (never push to public repo)
+RELEASE_GUIDE.md
+scripts/
+tools/
+source/
+dist/
+packs/*/pack.json
+*.exe
+*.py
+*.ps1
+*.bat
+*.sh
+*.muktosticker
+.work/
+__pycache__/
+*.pyc
+*.tmp
+.DS_Store
+Thumbs.db

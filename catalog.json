@@ -1,0 +1,39 @@
+{
+  "schema_version": 1,
+  "packs": [
+    {
+      "id": "mukto_desi_cha_text",
+      "name": "দেশি চা ও আড্ডা",
+      "name_en": "Desi Cha & Adda",
+      "description": "প্রতিদিনের আড্ডা ও চা খাওয়ার দেশি এক্সপ্রেশনে জমে উঠুক চ্যাট।",
+      "description_en": "Add local Bangladeshi adda and tea-time vibes to every chat.",
+      "author": "Mukto Keyboard",
+      "version": "1.0.0",
+      "sticker_count": 15,
+      "size_bytes": 562076,
+      "animated": false,
+      "enabled": true,
+      "min_app_version": 1,
+      "tray_icon_url": "https://raw.githubusercontent.com/JSOrganizations/MuktoStickerPack/main/packs/mukto_desi_cha_text/tray.webp",
+      "download_url": "https://github.com/JSOrganizations/MuktoStickerPack/releases/download/mukto_desi_cha_text-v1.0.0/mukto_desi_cha_text.muktosticker",
+      "sha256": "48e4e36f1a49c17156a9eb117efc4ebede62a1bc7b9c8551b8d14878f0f9c6c0"
+    },
+    {
+      "id": "mukto_pookie",
+      "name": "কিউট পুকি",
+      "name_en": "Cute Pookie",
+      "description": "মিষ্টি ও কিউট এক্সপ্রেশনে প্রিয়জন ও বন্ধুদের সাথে চ্যাট হোক আরও আনন্দময়।",
+      "description_en": "Express cute emotions and playful moods in your daily chats.",
+      "author": "Mukto Keyboard",
+      "version": "1.0.0",
+      "sticker_count": 15,
+      "size_bytes": 440870,
+      "animated": false,
+      "enabled": true,
+      "min_app_version": 1,
+      "tray_icon_url": "https://raw.githubusercontent.com/JSOrganizations/MuktoStickerPack/main/packs/mukto_pookie/tray.webp",
+      "download_url": "https://github.com/JSOrganizations/MuktoStickerPack/releases/download/mukto_pookie-v1.0.0/mukto_pookie.muktosticker",
+      "sha256": "698a442450c0a702d6a6603b7b40d00a461376b77aa193a68f3048a38b0331c0"
+    }
+  ]
+}
