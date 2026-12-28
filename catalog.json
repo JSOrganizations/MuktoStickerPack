@@ -19,6 +19,23 @@
       "sha256": "ae5572927d665214416700e6b8c59585086bb2fa5e2224a03a2c1bc16f6d4368"
     },
     {
+      "id": "mukto_moodies",
+      "name": "মুক্ত মুডিজ",
+      "name_en": "Mukto Moodies",
+      "description": "চুলওয়ালা মুডিজ ফেসে সব মুডের এক্সপ্রেশন — হাসি, রাগ, অবাক, ঘুম, সব এক প্যাকে।",
+      "description_en": "Hair-styled Moodies faces for every mood — happy, angry, surprised, sleepy and more in one pack.",
+      "author": "Mukto Keyboard",
+      "version": "1.0.0",
+      "sticker_count": 107,
+      "size_bytes": 2445760,
+      "animated": false,
+      "enabled": true,
+      "min_app_version": 1,
+      "tray_icon_url": "https://raw.githubusercontent.com/JSOrganizations/MuktoStickerPack/main/packs/mukto_moodies/tray.webp",
+      "download_url": "https://github.com/JSOrganizations/MuktoStickerPack/releases/download/packs/mukto_moodies_v1.0.0.muktosticker",
+      "sha256": "519047582c8fee61518b8ad75b177ea209b174460ce3ca9ef7d4feb0771663b6"
+    },
+    {
       "id": "mukto_pookie",
       "name": "কিউট পুকি",
       "name_en": "Cute Pookie",
