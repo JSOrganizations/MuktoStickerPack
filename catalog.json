@@ -19,6 +19,23 @@
       "sha256": "ae5572927d665214416700e6b8c59585086bb2fa5e2224a03a2c1bc16f6d4368"
     },
     {
+      "id": "mukto_dynamic",
+      "name": "দেশি বাগধারা",
+      "name_en": "Desi Bagdhara",
+      "description": "টাকার কুমির থেকে ঢেঁকি স্বর্গে গেলেও ধান ভানে — বাংলা বাগধারা আর দেশি এক্সপ্রেশনের স্টিকার।",
+      "description_en": "Bengali idioms and desi expressions as stickers, from Takar Kumir to Dheki in heaven.",
+      "author": "Mukto Keyboard",
+      "version": "1.0.0",
+      "sticker_count": 16,
+      "size_bytes": 865214,
+      "animated": false,
+      "enabled": true,
+      "min_app_version": 1,
+      "tray_icon_url": "https://raw.githubusercontent.com/JSOrganizations/MuktoStickerPack/main/packs/mukto_dynamic/tray.webp",
+      "download_url": "https://github.com/JSOrganizations/MuktoStickerPack/releases/download/packs/mukto_dynamic_v1.0.0.muktosticker",
+      "sha256": "c40d99466754f00c39a3a5497ff9b95be73d7f7617b37cf4984022a8c9d7b482"
+    },
+    {
       "id": "mukto_moodies",
       "name": "মুক্ত মুডিজ",
       "name_en": "Mukto Moodies",
